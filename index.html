@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <title>資產規劃方案比較</title>
+    <style>
+        body { font-family: "Microsoft JhengHei", "PingFang TC", sans-serif; background-color: #f4f7f6; padding: 20px; }
+        .container { max-width: 950px; margin: 0 auto; background: #fff; border: 2px solid #005596; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        .header { background: #005596; color: #fff; padding: 20px; text-align: center; font-size: 24px; font-weight: bold; }
+        .匯率 { background: #f2f9f9; text-align: right; padding: 10px 20px; color: #666; font-size: 14px; border-bottom: 1px solid #ddd; }
+        table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+        th { background: #00A497; color: #fff; padding: 15px; border: 1px solid #fff; font-size: 16px; }
+        td { padding: 12px; border: 1px solid #eee; text-align: center; font-size: 15px; }
+        .year-label { background: #f2f9f9; color: #005596; font-weight: bold; width: 120px; }
+        .item-label { text-align: left; padding-left: 20px; font-weight: bold; background: #fff; }
+        .highlight-blue { color: #005596; font-weight: bold; font-size: 17px; }
+        .highlight-teal { color: #00A497; font-weight: bold; }
+        .bank-col { background: #fcfcfc; color: #777; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">資產傳承與規劃對比分析表</div>
+    <div class="匯率">計算基準：台幣 300 萬 / 美金匯率 31.5 (換算約 95,238 USD)</div>
+    <table>
+        <thead>
+            <tr>
+                <th>保單年度</th>
+                <th>比較項目 (單位:美金)</th>
+                <th>台幣定存 (1.6%)</th>
+                <th>PFK (傳承型)</th>
+                <th>PFO (領回型)</th>
+                <th>FEF (保證型)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td rowspan="3" class="year-label">第 10 年<br>(65 歲)</td>
+                <td class="item-label">累計生存領回現金</td>
+                <td class="bank-col">0</td>
+                <td>0</td>
+                <td>11,811</td>
+                <td class="highlight-teal">29,913</td>
+            </tr>
+            <tr>
+                <td class="item-label">身故傳承保障總額</td>
+                <td class="bank-col">111,625</td>
+                <td class="highlight-blue">219,683</td>
+                <td>117,219</td>
+                <td>102,861</td>
+            </tr>
+            <tr>
+                <td class="item-label">年度末解約價值</td>
+                <td class="bank-col">111,625</td>
+                <td>110,272</td>
+                <td>97,737</td>
+                <td>90,322</td>
+            </tr>
+            <tr style="border-top: 2px solid #005596;">
+                <td rowspan="3" class="year-label">第 20 年<br>(75 歲)</td>
+                <td class="item-label">累計生存領回現金</td>
+                <td class="bank-col">0</td>
+                <td>0</td>
+                <td>41,208</td>
+                <td class="highlight-teal">53,165</td>
+            </tr>
+            <tr>
+                <td class="item-label">身故傳承保障總額</td>
+                <td class="bank-col">130,830</td>
+                <td class="highlight-blue">226,543</td>
+                <td>127,751</td>
+                <td>99,960</td>
+            </tr>
+            <tr>
+                <td class="item-label">年度末解約價值</td>
+                <td class="bank-col">130,830</td>
+                <td>153,049</td>
+                <td>111,865</td>
+                <td>98,000</td>
+            </tr>
+            <tr style="border-top: 2px solid #005596;">
+                <td rowspan="3" class="year-label">第 30 年<br>(85 歲)</td>
+                <td class="item-label">累計生存領回現金</td>
+                <td class="bank-col">0</td>
+                <td>0</td>
+                <td class="highlight-teal">72,504</td>
+                <td>-</td>
+            </tr>
+            <tr>
+                <td class="item-label">身故傳承保障總額</td>
+                <td class="bank-col">153,334</td>
+                <td class="highlight-blue">257,801</td>
+                <td>148,806</td>
+                <td>-</td>
+            </tr>
+            <tr>
+                <td class="item-label">年度末解約價值</td>
+                <td class="bank-col">153,334</td>
+                <td>225,567</td>
+                <td>136,195</td>
+                <td>-</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+</body>
+</html>
